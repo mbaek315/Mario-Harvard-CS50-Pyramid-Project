@@ -1,9 +1,6 @@
 #include <stdio.h>
 #include <cs50.h>
 
-#include <stdio.h>
-#include <cs50.h>
-
 void print_row(int bricks);
 
 
